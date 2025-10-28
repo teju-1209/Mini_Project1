@@ -1,0 +1,245 @@
+timestamp,anomaly_reason,detected_objects
+2025-10-28 00:14:19,Food/Drink not allowed: cup,cup
+2025-10-28 00:14:21,Food/Drink not allowed: cup,"book, cup"
+2025-10-28 00:14:22,Food/Drink not allowed: cup,"book, cup"
+2025-10-28 00:14:23,Food/Drink not allowed: cup,cup
+2025-10-28 00:14:27,Food/Drink not allowed: bottle,"bottle, scissors"
+2025-10-28 00:14:27,Food/Drink not allowed: bottle,"bottle, scissors"
+2025-10-28 00:14:27,Food/Drink not allowed: bottle,"scissors, bottle"
+2025-10-28 00:14:27,Food/Drink not allowed: bottle,"refrigerator, bottle"
+2025-10-28 00:14:27,Food/Drink not allowed: bottle,"refrigerator, bottle"
+2025-10-28 00:14:27,Food/Drink not allowed: bottle,"refrigerator, bottle"
+2025-10-28 00:14:28,Food/Drink not allowed: bottle,"refrigerator, bottle, chair, bottle"
+2025-10-28 00:14:28,Food/Drink not allowed: bottle,"refrigerator, bottle"
+2025-10-28 00:14:28,Food/Drink not allowed: bottle,"refrigerator, bottle, chair"
+2025-10-28 00:14:28,Food/Drink not allowed: bottle,"refrigerator, bottle, chair"
+2025-10-28 00:14:29,Food/Drink not allowed: bottle,"refrigerator, bottle, chair"
+2025-10-28 00:14:29,Food/Drink not allowed: bottle,"refrigerator, bottle, chair"
+2025-10-28 00:14:29,Food/Drink not allowed: bottle,"refrigerator, bottle, chair"
+2025-10-28 00:14:30,Food/Drink not allowed: bottle,"refrigerator, bottle"
+2025-10-28 00:14:30,Food/Drink not allowed: bottle,"refrigerator, bottle"
+2025-10-28 00:14:30,Food/Drink not allowed: bottle,"refrigerator, bottle"
+2025-10-28 00:14:30,Food/Drink not allowed: bottle,bottle
+2025-10-28 00:14:31,Food/Drink not allowed: bottle,"refrigerator, bottle"
+2025-10-28 00:14:31,Food/Drink not allowed: bottle,"refrigerator, bottle"
+2025-10-28 00:14:31,Food/Drink not allowed: bottle,"refrigerator, bottle"
+2025-10-28 00:14:31,Food/Drink not allowed: bottle,"refrigerator, bottle"
+2025-10-28 00:14:31,Food/Drink not allowed: bottle,"refrigerator, bottle"
+2025-10-28 00:14:31,Food/Drink not allowed: bottle,"refrigerator, bottle"
+2025-10-28 00:14:32,Food/Drink not allowed: bottle,"refrigerator, bottle"
+2025-10-28 00:14:32,Food/Drink not allowed: cup,"refrigerator, cup"
+2025-10-28 00:14:32,Food/Drink not allowed: bottle,"refrigerator, bottle"
+2025-10-28 00:14:32,Food/Drink not allowed: bottle,"refrigerator, bottle"
+2025-10-28 00:14:32,Food/Drink not allowed: bottle,"refrigerator, bottle"
+2025-10-28 00:14:33,Food/Drink not allowed: bottle,"refrigerator, bottle"
+2025-10-28 00:14:33,Food/Drink not allowed: bottle,"refrigerator, bottle"
+2025-10-28 00:14:33,Food/Drink not allowed: bottle,"refrigerator, bottle"
+2025-10-28 00:14:34,Food/Drink not allowed: bottle,"refrigerator, bottle"
+2025-10-28 00:14:34,Food/Drink not allowed: bottle,"refrigerator, bottle"
+2025-10-28 00:14:35,Food/Drink not allowed: bottle,"refrigerator, bottle"
+2025-10-28 00:14:35,Food/Drink not allowed: bottle,"refrigerator, bottle"
+2025-10-28 00:14:37,Food/Drink not allowed: bottle,"refrigerator, bottle"
+2025-10-28 00:14:37,Food/Drink not allowed: bottle,bottle
+2025-10-28 00:14:37,Food/Drink not allowed: bottle,bottle
+2025-10-28 00:14:37,Food/Drink not allowed: bottle,"refrigerator, bottle"
+2025-10-28 00:14:37,Food/Drink not allowed: bottle,bottle
+2025-10-28 00:14:38,Food/Drink not allowed: bottle,"refrigerator, bottle"
+2025-10-28 00:14:38,Food/Drink not allowed: bottle,"refrigerator, bottle"
+2025-10-28 00:14:38,Food/Drink not allowed: bottle,bottle
+2025-10-28 00:14:38,Food/Drink not allowed: bottle,bottle
+2025-10-28 00:14:38,Food/Drink not allowed: bottle,bottle
+2025-10-28 00:14:38,Food/Drink not allowed: bottle,"refrigerator, bottle"
+2025-10-28 00:14:39,Food/Drink not allowed: bottle,bottle
+2025-10-28 00:14:39,Food/Drink not allowed: bottle,"refrigerator, bottle"
+2025-10-28 00:14:39,Food/Drink not allowed: bottle,"refrigerator, bottle"
+2025-10-28 00:14:40,Food/Drink not allowed: bottle,"refrigerator, bottle"
+2025-10-28 00:14:40,Food/Drink not allowed: bottle,"refrigerator, bottle"
+2025-10-28 00:14:40,Food/Drink not allowed: bottle,bottle
+2025-10-28 00:14:40,Food/Drink not allowed: bottle,bottle
+2025-10-28 00:14:40,Food/Drink not allowed: bottle,"refrigerator, bottle"
+2025-10-28 00:14:40,Food/Drink not allowed: bottle,bottle
+2025-10-28 00:14:41,Food/Drink not allowed: bottle,"refrigerator, bottle"
+2025-10-28 00:14:41,Food/Drink not allowed: bottle,"refrigerator, bottle"
+2025-10-28 00:14:41,Food/Drink not allowed: bottle,"refrigerator, bottle"
+2025-10-28 00:14:41,Food/Drink not allowed: bottle,"refrigerator, bottle"
+2025-10-28 00:14:42,Food/Drink not allowed: bottle,"refrigerator, bottle"
+2025-10-28 00:14:42,Food/Drink not allowed: bottle,bottle
+2025-10-28 00:14:42,Food/Drink not allowed: bottle,"refrigerator, bottle"
+2025-10-28 00:14:42,Food/Drink not allowed: bottle,"refrigerator, bottle"
+2025-10-28 00:14:43,Food/Drink not allowed: bottle,bottle
+2025-10-28 00:14:43,Food/Drink not allowed: bottle,"refrigerator, bottle"
+2025-10-28 00:14:43,Food/Drink not allowed: bottle,bottle
+2025-10-28 00:14:43,Food/Drink not allowed: bottle,bottle
+2025-10-28 00:14:44,Food/Drink not allowed: bottle,bottle
+2025-10-28 00:14:44,Food/Drink not allowed: bottle,bottle
+2025-10-28 00:14:44,Food/Drink not allowed: bottle,"refrigerator, bottle"
+2025-10-28 00:14:44,Food/Drink not allowed: bottle,bottle
+2025-10-28 00:14:45,Food/Drink not allowed: cup,"refrigerator, bottle, cup"
+2025-10-28 00:14:45,Food/Drink not allowed: bottle,"refrigerator, bottle"
+2025-10-28 00:14:45,Food/Drink not allowed: bottle,"refrigerator, bottle"
+2025-10-28 00:14:45,Food/Drink not allowed: bottle,"refrigerator, bottle"
+2025-10-28 00:14:45,Food/Drink not allowed: bottle,"refrigerator, bottle"
+2025-10-28 00:14:46,Food/Drink not allowed: bottle,"refrigerator, bottle"
+2025-10-28 00:14:46,Food/Drink not allowed: bottle,"refrigerator, bottle"
+2025-10-28 00:14:46,Food/Drink not allowed: bottle,"refrigerator, bottle"
+2025-10-28 00:14:46,Food/Drink not allowed: bottle,"refrigerator, bottle"
+2025-10-28 00:14:46,Food/Drink not allowed: bottle,"refrigerator, bottle"
+2025-10-28 00:14:46,Food/Drink not allowed: bottle,"refrigerator, bottle"
+2025-10-28 00:14:47,Food/Drink not allowed: bottle,"refrigerator, bottle"
+2025-10-28 00:14:47,Food/Drink not allowed: bottle,"refrigerator, bottle, chair"
+2025-10-28 00:14:47,Food/Drink not allowed: bottle,"dining table, bottle, chair"
+2025-10-28 00:14:47,Food/Drink not allowed: bottle,"refrigerator, bottle"
+2025-10-28 00:14:48,Food/Drink not allowed: bottle,"refrigerator, bottle"
+2025-10-28 00:14:48,Food/Drink not allowed: bottle,"refrigerator, bottle"
+2025-10-28 00:14:53,Food/Drink not allowed: cup,"person, keyboard, cup"
+2025-10-28 00:14:54,Food/Drink not allowed: cup,"person, keyboard, cup"
+2025-10-28 00:14:54,Food/Drink not allowed: cup,"person, keyboard, cup"
+2025-10-28 00:14:59,Jewelry detected on person: tie,tie
+2025-10-28 00:15:01,Jewelry detected on person: tie,tie
+2025-10-28 00:15:02,Jewelry detected on person: tie,tie
+2025-10-28 00:15:03,Food/Drink not allowed: bottle,bottle
+2025-10-28 00:15:04,Jewelry detected on person: tie,"tie, tie"
+2025-10-28 00:15:05,Jewelry detected on person: tie,"person, tie"
+2025-10-28 00:15:05,Jewelry detected on person: tie,tie
+2025-10-28 00:15:07,Bag detected: handbag,handbag
+2025-10-28 00:15:07,Jewelry detected on person: tie,tie
+2025-10-28 00:15:08,Jewelry detected on person: tie,"person, tie"
+2025-10-28 00:15:12,Jewelry detected on person: tie,tie
+2025-10-28 00:15:13,Jewelry detected on person: tie,tie
+2025-10-28 00:15:16,Bag detected: backpack,"backpack, book"
+2025-10-28 00:15:16,Bag detected: handbag,"handbag, book"
+2025-10-28 00:15:16,Bag detected: handbag,handbag
+2025-10-28 00:15:17,Bag detected: backpack,backpack
+2025-10-28 00:15:17,Bag detected: backpack,backpack
+2025-10-28 00:15:18,Bag detected: suitcase,suitcase
+2025-10-28 00:15:18,Bag detected: suitcase,suitcase
+2025-10-28 00:15:18,Bag detected: suitcase,suitcase
+2025-10-28 00:15:19,Bag detected: suitcase,suitcase
+2025-10-28 00:15:19,Bag detected: suitcase,suitcase
+2025-10-28 00:15:19,Bag detected: suitcase,suitcase
+2025-10-28 00:15:21,Jewelry detected on person: tie,tie
+2025-10-28 00:15:21,Jewelry detected on person: tie,tie
+2025-10-28 00:15:26,Bag detected: suitcase,suitcase
+2025-10-28 00:15:26,Bag detected: suitcase,"suitcase, keyboard"
+2025-10-28 00:15:26,Bag detected: suitcase,"suitcase, keyboard"
+2025-10-28 00:15:27,Bag detected: suitcase,"suitcase, keyboard"
+2025-10-28 00:15:42,Bag detected: suitcase,"suitcase, chair"
+2025-10-28 00:15:42,Bag detected: suitcase,"suitcase, chair, book"
+2025-10-28 00:15:43,Bag detected: suitcase,"suitcase, chair, book"
+2025-10-28 00:15:43,Bag detected: suitcase,"suitcase, chair, book, book, book"
+2025-10-28 00:15:43,Bag detected: suitcase,"suitcase, chair, book, book, book"
+2025-10-28 00:15:43,Bag detected: suitcase,"suitcase, chair, book, book, book"
+2025-10-28 00:15:43,Bag detected: suitcase,"suitcase, chair, person, book, book, book"
+2025-10-28 00:15:44,Bag detected: suitcase,"suitcase, book, chair, person, book, book"
+2025-10-28 00:15:44,Bag detected: suitcase,"suitcase, chair, person, book, book"
+2025-10-28 00:15:44,Bag detected: suitcase,"suitcase, chair, person, book, book, book"
+2025-10-28 00:15:45,Bag detected: suitcase,"suitcase, chair, book, book"
+2025-10-28 00:15:45,Bag detected: suitcase,"suitcase, chair, book, book"
+2025-10-28 00:15:45,Bag detected: suitcase,"chair, suitcase, chair, book, book"
+2025-10-28 00:15:45,Bag detected: suitcase,"suitcase, chair, book, book"
+2025-10-28 00:15:45,Bag detected: suitcase,"suitcase, chair, book, book"
+2025-10-28 00:15:45,Bag detected: suitcase,"suitcase, chair, book, book, book"
+2025-10-28 00:15:46,Bag detected: suitcase,"suitcase, chair, book, book, book"
+2025-10-28 00:15:46,Bag detected: suitcase,"suitcase, chair, book, book, book"
+2025-10-28 00:15:47,Bag detected: suitcase,"suitcase, chair, book, book, book"
+2025-10-28 00:15:47,Bag detected: suitcase,"suitcase, chair, book, book, book"
+2025-10-28 00:15:47,Bag detected: suitcase,"suitcase, chair, person, book"
+2025-10-28 00:15:50,Food/Drink not allowed: cup,cup
+2025-10-28 00:15:51,Bag detected: suitcase,suitcase
+2025-10-28 00:15:51,Bag detected: suitcase,suitcase
+2025-10-28 00:15:51,Bag detected: suitcase,suitcase
+2025-10-28 00:15:52,Bag detected: suitcase,suitcase
+2025-10-28 00:15:52,Bag detected: suitcase,suitcase
+2025-10-28 00:15:52,Bag detected: suitcase,suitcase
+2025-10-28 00:15:52,Bag detected: suitcase,suitcase
+2025-10-28 00:15:52,Bag detected: suitcase,suitcase
+2025-10-28 00:15:52,Bag detected: suitcase,suitcase
+2025-10-28 00:15:53,Bag detected: suitcase,suitcase
+2025-10-28 00:15:53,Bag detected: suitcase,suitcase
+2025-10-28 00:15:53,Bag detected: suitcase,suitcase
+2025-10-28 00:15:53,Bag detected: suitcase,suitcase
+2025-10-28 00:15:53,Bag detected: suitcase,"toaster, suitcase"
+2025-10-28 00:15:54,Bag detected: suitcase,suitcase
+2025-10-28 00:15:54,Bag detected: suitcase,suitcase
+2025-10-28 00:15:54,Bag detected: suitcase,suitcase
+2025-10-28 00:15:54,Bag detected: suitcase,suitcase
+2025-10-28 00:15:55,Bag detected: suitcase,suitcase
+2025-10-28 00:15:55,Bag detected: suitcase,suitcase
+2025-10-28 00:15:55,Bag detected: suitcase,suitcase
+2025-10-28 00:15:55,Bag detected: suitcase,suitcase
+2025-10-28 00:15:55,Bag detected: suitcase,suitcase
+2025-10-28 00:15:57,Bag detected: suitcase,suitcase
+2025-10-28 00:15:58,Bag detected: suitcase,"suitcase, chair"
+2025-10-28 00:16:02,Food/Drink not allowed: bottle,bottle
+2025-10-28 00:16:02,Food/Drink not allowed: bottle,bottle
+2025-10-28 00:16:11,Food/Drink not allowed: cup,cup
+2025-10-28 00:16:39,Jewelry detected on person: tie,"person, tie, laptop, keyboard"
+2025-10-28 00:16:41,Food/Drink not allowed: sandwich,sandwich
+2025-10-28 00:16:41,Food/Drink not allowed: bottle,bottle
+2025-10-28 00:16:41,Food/Drink not allowed: cup,"bird, cup"
+2025-10-28 00:16:42,Food/Drink not allowed: bottle,bottle
+2025-10-28 00:16:42,Food/Drink not allowed: cup,cup
+2025-10-28 00:16:42,Food/Drink not allowed: cup,cup
+2025-10-28 00:16:43,Food/Drink not allowed: cup,cup
+2025-10-28 00:16:43,Food/Drink not allowed: cup,cup
+2025-10-28 00:16:43,Food/Drink not allowed: cup,cup
+2025-10-28 00:16:43,Food/Drink not allowed: bottle,bottle
+2025-10-28 00:16:43,Food/Drink not allowed: bottle,"dining table, bottle"
+2025-10-28 00:16:43,Food/Drink not allowed: bottle,bottle
+2025-10-28 00:16:44,Food/Drink not allowed: bottle,bottle
+2025-10-28 00:16:44,Food/Drink not allowed: bottle,"bed, vase, bottle"
+2025-10-28 00:16:44,Food/Drink not allowed: bottle,"bed, bottle"
+2025-10-28 00:16:44,Food/Drink not allowed: bottle,bottle
+2025-10-28 00:16:44,Food/Drink not allowed: bottle,"bed, bottle"
+2025-10-28 00:16:45,Food/Drink not allowed: bottle,"bed, book, bottle"
+2025-10-28 00:16:50,Food/Drink not allowed: bottle,bottle
+2025-10-28 00:16:50,Food/Drink not allowed: cup,cup
+2025-10-28 00:16:50,Food/Drink not allowed: bottle,bottle
+2025-10-28 00:16:51,Food/Drink not allowed: bottle,"dining table, bottle"
+2025-10-28 00:16:51,Food/Drink not allowed: cup,cup
+2025-10-28 00:16:51,Food/Drink not allowed: cup,"dining table, cup"
+2025-10-28 00:16:51,Food/Drink not allowed: cup,"dining table, cup"
+2025-10-28 00:16:51,Food/Drink not allowed: bottle,bottle
+2025-10-28 00:16:51,Food/Drink not allowed: bottle,bottle
+2025-10-28 00:16:52,Jewelry detected on person: tie,tie
+2025-10-28 00:16:52,Food/Drink not allowed: bottle,bottle
+2025-10-28 00:16:52,Food/Drink not allowed: cup,cup
+2025-10-28 00:16:52,Food/Drink not allowed: cup,cup
+2025-10-28 00:16:52,Jewelry detected on person: tie,"tie, cup"
+2025-10-28 00:16:52,Food/Drink not allowed: cup,cup
+2025-10-28 00:16:53,Food/Drink not allowed: cup,cup
+2025-10-28 00:16:53,Jewelry detected on person: tie,"tie, cup"
+2025-10-28 00:16:53,Food/Drink not allowed: cup,cup
+2025-10-28 00:16:53,Food/Drink not allowed: cup,cup
+2025-10-28 00:16:53,Jewelry detected on person: tie,tie
+2025-10-28 00:16:54,Food/Drink not allowed: cup,cup
+2025-10-28 00:16:54,Food/Drink not allowed: cup,cup
+2025-10-28 00:16:54,Food/Drink not allowed: cup,cup
+2025-10-28 00:16:54,Food/Drink not allowed: cup,cup
+2025-10-28 00:16:54,Food/Drink not allowed: cup,cup
+2025-10-28 00:16:55,Food/Drink not allowed: cup,cup
+2025-10-28 00:16:55,Food/Drink not allowed: cup,cup
+2025-10-28 00:16:55,Food/Drink not allowed: cup,cup
+2025-10-28 00:16:55,Food/Drink not allowed: cup,cup
+2025-10-28 00:16:55,Food/Drink not allowed: cup,cup
+2025-10-28 00:16:55,Food/Drink not allowed: cup,cup
+2025-10-28 00:16:56,Food/Drink not allowed: cup,cup
+2025-10-28 00:16:57,Food/Drink not allowed: cup,cup
+2025-10-28 00:16:58,Food/Drink not allowed: bottle,"dining table, bottle"
+2025-10-28 00:16:58,Jewelry detected on person: tie,tie
+2025-10-28 00:16:58,Food/Drink not allowed: bottle,bottle
+2025-10-28 00:16:59,Food/Drink not allowed: bottle,bottle
+2025-10-28 00:17:00,Food/Drink not allowed: bottle,bottle
+2025-10-28 00:17:09,Jewelry detected on person: tie,tie
+2025-10-28 00:17:10,Jewelry detected on person: tie,"person, tie, book"
+2025-10-28 00:17:10,Bag detected: suitcase,"suitcase, person"
+2025-10-28 00:17:11,Jewelry detected on person: tie,tie
+2025-10-28 00:17:13,Food/Drink not allowed: bottle,bottle
+2025-10-28 00:17:19,Food/Drink not allowed: cup,cup
+2025-10-28 00:17:20,Food/Drink not allowed: bottle,bottle
+2025-10-28 00:17:20,Food/Drink not allowed: bottle,bottle
+2025-10-28 00:17:39,Bag detected: suitcase,suitcase
+2025-10-28 00:17:39,Bag detected: suitcase,suitcase
+2025-10-28 00:17:39,Bag detected: suitcase,suitcase
+2025-10-28 00:17:39,Bag detected: suitcase,suitcase
+2025-10-28 00:17:39,Bag detected: suitcase,suitcase
